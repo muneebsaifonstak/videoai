@@ -3,12 +3,12 @@ entries:
   videoai:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-03-31T15:25:25.30782615+05:00"
+    created: "2026-03-31T23:45:09.261943589+05:00"
     description: A Helm chart for Kubernetes
-    digest: 50ce70dd6cf0a188eeb5da7f4cbb1acb3489eb5c735f3c3889e9317d6ae55aa6
+    digest: a163eb2c4767741c77a0e60f8c80fe0c5c3f3128d7132befcf1f0373f4b00f1c
     name: videoai
     type: application
     urls:
     - videoai-0.1.0.tgz
     version: 0.1.0
-generated: "2026-03-31T15:25:25.306237964+05:00"
+generated: "2026-03-31T23:45:09.260664096+05:00"
